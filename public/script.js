@@ -1,4 +1,4 @@
-for (const track of document.querySelectorAll('.marquee-track, .topic-grid, .step-list, .testimonial-scroller')) {
+for (const track of document.querySelectorAll('.testimonial-scroller')) {
   const frame = document.createElement('div');
   frame.className = 'carousel-frame';
   const viewport = document.createElement('div');
